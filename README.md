@@ -1,7 +1,7 @@
 <h1 align="center">Look Before You Answer</h1>
 <p align="center"><strong>An Empirical Study of Active Embodied Question Answering</strong></p>
 <p align="center">
-  Xu Tianzhuo &nbsp;·&nbsp; Haoyi Zhang<br>
+  Tianzhuo Xu &nbsp;·&nbsp; Haoyi Zhang<br>
   School of Artificial Intelligence, The Chinese University of Hong Kong, Shenzhen
 </p>
 <p align="center">
@@ -46,7 +46,7 @@ We sampled **60 OpenEQA questions across 34 HM3D scenes** with seed 42. All five
 
 **Exploration helped.** G2 kept the question-aware planner and randomized only the navigation targets. It earned full credit on 11 questions that G1 missed and lost full credit on two, a net gain of **15 percentage points**.
 
-**The coffee pot was an exception.** Q45 was the only question on which G3 earned full credit and G2 did not. The reverse happened on four questions. Random targets may have exposed the agent to more rooms, but we did not measure spatial coverage directly.
+**The coffee pot was an exception.** Q45 was the only question on which G3 earned full credit and G2 did not. The reverse happened on four questions. Random targets may have exposed the agent to more rooms.
 
 **G3 and G4 each earned full credit on 14 of 60 questions.** Both earned full credit on the same 10 questions, and each earned full credit on four others.
 
