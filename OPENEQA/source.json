@@ -1,0 +1,24 @@
+{
+  "repository": "https://github.com/facebookresearch/open-eqa",
+  "revision": "cfa3fce4595c1622bb2f8a38ae2ca9aae9eb685b",
+  "source_url": "https://raw.githubusercontent.com/facebookresearch/open-eqa/cfa3fce4595c1622bb2f8a38ae2ca9aae9eb685b/data/open-eqa-v0.json",
+  "source_sha256": "a64dd101133213fa3b5ca31e5af8216662471aa34894b443d803f497757557ee",
+  "selection": "episode_history starts with 'hm3d-v0/'",
+  "original_question_count": 1636,
+  "hm3d_question_count": 557,
+  "episode_history_count": 63,
+  "categories": {
+    "attribute recognition": 77,
+    "functional reasoning": 71,
+    "object localization": 103,
+    "object recognition": 75,
+    "object state recognition": 90,
+    "spatial understanding": 69,
+    "world knowledge": 72
+  },
+  "files": {
+    "hm3d-questions-only.json": "HM3D questions with reference answers removed.",
+    "questions60.json": "The study split, seed and project-defined scene starts.",
+    "LICENSE": "Upstream OpenEQA license."
+  }
+}

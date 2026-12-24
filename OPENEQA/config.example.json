@@ -1,0 +1,22 @@
+{
+  "model": "gpt-6.1-terra",
+  "reasoning_effort": "high",
+  "agent_id": "REPLACE_WITH_YOUR_AGENT_ID",
+  "skills": [
+    {
+      "type": "skill_reference",
+      "skill_id": "REPLACE_WITH_YOUR_GLOBAL_SKILL_ID",
+      "version": "1"
+    },
+    {
+      "type": "skill_reference",
+      "skill_id": "REPLACE_WITH_YOUR_LOCAL_SKILL_ID",
+      "version": "1"
+    }
+  ],
+  "scene_root": "/path/to/hm3d",
+  "bridge_port": 18911,
+  "policy_port": 18914,
+  "sensor_height": 1.25,
+  "max_steps": 20
+}

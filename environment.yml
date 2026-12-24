@@ -1,0 +1,12 @@
+# Base environment. Habitat-GS is built separately by scripts/install-habitat-gs.sh
+# after cloning habitat-gs and its recursive submodules into this directory.
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      # Match the Habitat-GS Python dependency constraints before SDK installation.
+      - "numpy>=2.0,<2.4"
+      - "Pillow==10.4.0"
+      - "-e ./SuperNav[agents,evaluation]"

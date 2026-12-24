@@ -1,0 +1,150 @@
+diff --git a/configs/methods/learned-executor.json b/configs/methods/learned-executor.json
+--- a/configs/methods/learned-executor.json
++++ b/configs/methods/learned-executor.json
+@@ -23 +23 @@
+-        "NAV_LOCALNAV_DONE_THRESHOLD": "0.5",
++        "NAV_LOCALNAV_DONE_THRESHOLD": "0.1",
+diff --git a/src/supernav/backends/habitat/simulator/api.py b/src/supernav/backends/habitat/simulator/api.py
+--- a/src/supernav/backends/habitat/simulator/api.py
++++ b/src/supernav/backends/habitat/simulator/api.py
+@@ -33,0 +34 @@ class HabitatAdapterApiMixin:
++                        "agent_height": "float (optional; body height in metres, independent of sensor height)",
+diff --git a/src/supernav/backends/habitat/simulator/configuration.py b/src/supernav/backends/habitat/simulator/configuration.py
+--- a/src/supernav/backends/habitat/simulator/configuration.py
++++ b/src/supernav/backends/habitat/simulator/configuration.py
+@@ -41,0 +42,4 @@ def make_configuration(settings: Mapping[str, Any]):
++    if "agent_height" in settings:
++        config.agents[agent_id].height = float(settings["agent_height"])
++        if settings.get("default_agent_navmesh", False):
++            config.sim_cfg.navmesh_settings.agent_height = config.agents[agent_id].height
+diff --git a/src/supernav/backends/habitat/simulator/motion.py b/src/supernav/backends/habitat/simulator/motion.py
+--- a/src/supernav/backends/habitat/simulator/motion.py
++++ b/src/supernav/backends/habitat/simulator/motion.py
+@@ -1369 +1369 @@ class HabitatAdapterNavigationMixin:
+-        n_steps = self._resolve_n_steps(action, payload)
++        n_steps = self._resolve_n_steps(action, payload) if session.allows_action(action) else 0
+@@ -1378 +1378 @@ class HabitatAdapterNavigationMixin:
+-            session.last_action = str(action)
++            session.record_action(action)
+@@ -1468 +1468 @@ class HabitatAdapterNavigationMixin:
+-        n_steps = self._resolve_n_steps(action, payload)
++        n_steps = self._resolve_n_steps(action, payload) if session.allows_action(action) else 0
+@@ -1482 +1482 @@ class HabitatAdapterNavigationMixin:
+-            session.last_action = str(action)
++            session.record_action(action)
+@@ -1571,0 +1572,2 @@ class HabitatAdapterNavigationMixin:
++        if session.remaining_runs is not None:
++            response["movement_budget"] = session.movement_budget()
+diff --git a/src/supernav/backends/habitat/simulator/session_scene.py b/src/supernav/backends/habitat/simulator/session_scene.py
+--- a/src/supernav/backends/habitat/simulator/session_scene.py
++++ b/src/supernav/backends/habitat/simulator/session_scene.py
+@@ -87,0 +88 @@ class HabitatAdapterSessionSceneMixin:
++        self._maybe_update_float(settings, "agent_height", payload)
+@@ -128,0 +130 @@ class HabitatAdapterSessionSceneMixin:
++                remaining_runs=payload.get("movement_runs"),
+diff --git a/src/supernav/backends/habitat/simulator/types.py b/src/supernav/backends/habitat/simulator/types.py
+--- a/src/supernav/backends/habitat/simulator/types.py
++++ b/src/supernav/backends/habitat/simulator/types.py
+@@ -110,0 +111,15 @@ class _Session:
++    remaining_runs: Optional[int] = None
++    budget_exhausted: bool = False
++
++    def allows_action(self, action):
++        if self.remaining_runs == 0 and action != self.last_action:
++            self.budget_exhausted = True
++        return not self.budget_exhausted
++
++    def record_action(self, action):
++        if self.remaining_runs is not None and action != self.last_action:
++            self.remaining_runs -= 1
++        self.last_action = str(action)
++
++    def movement_budget(self):
++        return {"remaining": self.remaining_runs, "exhausted": self.budget_exhausted}
+diff --git a/src/supernav/methods/localnav/navigation.py b/src/supernav/methods/localnav/navigation.py
+--- a/src/supernav/methods/localnav/navigation.py
++++ b/src/supernav/methods/localnav/navigation.py
+@@ -187,0 +188 @@ def _recover(
++    max_steps: int = 20,
+@@ -216 +217 @@ def _recover(
+-    for payload in payloads:
++    for payload in _split_into_primitives(payloads)[:max_steps]:
+@@ -220,0 +222,2 @@ def _recover(
++        if result.get("steps_taken") == 0:
++            break
+@@ -235 +238 @@ def _align_to_goal_direction(
+-    adapter, session_id: str, direction: "str | None", frame_cb=None
++    adapter, session_id: str, direction: "str | None", frame_cb=None, max_steps: int = 20
+@@ -253 +256 @@ def _align_to_goal_direction(
+-    for _ in range(max(1, int(round(degrees / 10.0)))):
++    for _ in range(min(max_steps, max(1, int(round(degrees / 10.0))))):
+@@ -260,0 +264,2 @@ def _align_to_goal_direction(
++        if result.get("steps_taken") == 0:
++            break
+@@ -387 +392,2 @@ def navigate_with_localnav(
+-    max_steps = int(payload.get("max_steps", _env_int("NAV_LOCALNAV_MAX_STEPS", 100)))
++    grouped = getattr(session, "remaining_runs", None) is not None
++    max_steps = sys.maxsize if grouped else int(payload.get("max_steps", _env_int("NAV_LOCALNAV_MAX_STEPS", 20)))
+@@ -509,0 +516 @@ def navigate_with_localnav(
++            max_steps=max_steps,
+@@ -510,0 +518 @@ def navigate_with_localnav(
++    max_steps -= alignment_steps
+@@ -513 +521 @@ def navigate_with_localnav(
+-    while primitive_steps < max_steps:
++    while primitive_steps < max_steps and not (grouped and session.budget_exhausted):
+@@ -622,0 +631,3 @@ def navigate_with_localnav(
++                if result.get("steps_taken") == 0:
++                    interrupted = True
++                    break
+@@ -651,0 +663 @@ def navigate_with_localnav(
++                            max_steps=max_steps - primitive_steps,
+@@ -672,0 +685,2 @@ def navigate_with_localnav(
++    if grouped and session.budget_exhausted:
++        status = "budget_exhausted"
+@@ -701,0 +716,2 @@ def navigate_with_localnav(
++    if grouped:
++        result["movement_budget"] = session.movement_budget()
+diff --git a/src/supernav/methods/navigation/tools/navigation_localnav.py b/src/supernav/methods/navigation/tools/navigation_localnav.py
+--- a/src/supernav/methods/navigation/tools/navigation_localnav.py
++++ b/src/supernav/methods/navigation/tools/navigation_localnav.py
+@@ -70 +70 @@ class LocalNavigateTool:
+-                    "description": "max discrete primitives for this hop (default 100)",
++                    "description": "max total primitives for this hop, including alignment and recovery (default 20)",
+diff --git a/src/supernav/methods/navigation/tools/session.py b/src/supernav/methods/navigation/tools/session.py
+--- a/src/supernav/methods/navigation/tools/session.py
++++ b/src/supernav/methods/navigation/tools/session.py
+@@ -52,0 +53 @@ class InitSceneTool:
++                "movement_runs": {"type": "integer", "description": "Episode budget in consecutive movement runs"},
+@@ -114,0 +116,4 @@ class InitSceneTool:
++                "agent_height": {
++                    "type": "number",
++                    "description": "Optional agent body height in metres, independent of camera height.",
++                },
+@@ -137,0 +143,4 @@ class InitSceneTool:
++        if args.get("movement_runs") is not None:
++            payload["movement_runs"] = args["movement_runs"]
++        if args.get("agent_height") is not None:
++            payload["agent_height"] = args["agent_height"]
+diff --git a/src/supernav/runtime/cloud_agent.py b/src/supernav/runtime/cloud_agent.py
+new file mode 100644
+--- /dev/null
++++ b/src/supernav/runtime/cloud_agent.py
+@@ -0,0 +1,18 @@
++"""Load the local navigation recipe and convert MCP observations for EQA."""
++import json
++
++from supernav.paths import asset_root
++
++
++def learned_recipe() -> dict:
++    return json.loads((asset_root() / "configs/methods/learned-executor.json").read_text())
++
++
++def tool_output(result) -> list[dict]:
++    convert = {
++        "text": lambda item: {"type": "input_text", "text": item.text},
++        "image": lambda item: {
++            "type": "input_image", "image_url": f"data:{item.mimeType};base64,{item.data}",
++        },
++    }
++    return [convert[item.type](item) for item in result.content]

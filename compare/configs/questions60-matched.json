@@ -1,0 +1,1082 @@
+[
+  {
+    "question": "Is the blue lamp by the couch turned on?",
+    "category": "object state recognition",
+    "question_id": "e2970c04-f26d-48a0-bd68-3f9eb5c2a086",
+    "episode_history": "00892-bzCsHPLDztK",
+    "position": [
+      -3.815584897994995,
+      -0.008910393342375755,
+      5.610472202301025
+    ],
+    "rotation": [
+      0.5486510263048859,
+      0,
+      0.8360514645251185,
+      0
+    ],
+    "sample_index": 1
+  },
+  {
+    "question": "What can I use to water my plants?",
+    "category": "functional reasoning",
+    "question_id": "87019892-7a7f-4ce0-b1e6-4c0d6e87b90a",
+    "episode_history": "00802-wcojb4TFT35",
+    "position": [
+      -2.7434611320495605,
+      0.1417725831270218,
+      -10.94594955444336
+    ],
+    "rotation": [
+      0.7513213088061533,
+      0,
+      -0.659936580993817,
+      0
+    ],
+    "sample_index": 2
+  },
+  {
+    "question": "what is between the closet and the bedroom?",
+    "category": "object recognition",
+    "question_id": "df5a6203-24a0-40d7-b178-31fb02db71ef",
+    "episode_history": "00868-vd3HHTEpmyA",
+    "position": [
+      -6.323617458343506,
+      0.038851022720336914,
+      -1.1387182474136353
+    ],
+    "rotation": [
+      0.5165656891494109,
+      0,
+      0.8562475627957105,
+      0
+    ],
+    "sample_index": 3
+  },
+  {
+    "question": "Where is the abstract painting with blue circles?",
+    "category": "object localization",
+    "question_id": "26e6b5bf-e328-4e10-89e2-f1cea4949647",
+    "episode_history": "00882-rXXL6twQiWc",
+    "position": [
+      -1.23410165309906,
+      -1.5489959716796875,
+      -6.335305213928223
+    ],
+    "rotation": [
+      0.80510724255475,
+      0,
+      0.5931292675175345,
+      0
+    ],
+    "sample_index": 4
+  },
+  {
+    "question": "I need to blow my nose while taking a bath, what can I use?",
+    "category": "world knowledge",
+    "question_id": "0c81b6f8-2d46-4e07-a9d3-a019729d5570",
+    "episode_history": "00862-LT9Jq6dN3Ea",
+    "position": [
+      1.0060755014419556,
+      0.10602807998657227,
+      -4.515120506286621
+    ],
+    "rotation": [
+      0.13936280912277751,
+      0,
+      -0.9902413884671799,
+      0
+    ],
+    "sample_index": 5
+  },
+  {
+    "question": "Is this home on the first floor?",
+    "category": "world knowledge",
+    "question_id": "41693f7e-4192-495e-9b4e-b238432c6424",
+    "episode_history": "00813-svBbv1Pavdk",
+    "position": [
+      5.403718948364258,
+      0.07754674553871155,
+      -3.540540933609009
+    ],
+    "rotation": [
+      0.9866918505301013,
+      0,
+      -0.16260132870762223,
+      0
+    ],
+    "sample_index": 6
+  },
+  {
+    "question": "Where can I put my shoes?",
+    "category": "functional reasoning",
+    "question_id": "cf0e325d-cbd9-4206-94e6-db3ca30d2b03",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      2.8813371658325195,
+      0.018402770161628723,
+      -5.657071590423584
+    ],
+    "rotation": [
+      0.9930730759756501,
+      0,
+      -0.11749836497696813,
+      0
+    ],
+    "sample_index": 7
+  },
+  {
+    "question": "What is to the left of the dining table?",
+    "category": "spatial understanding",
+    "question_id": "b9fa3fcf-34f1-4eb5-a6d1-3fb4465ade39",
+    "episode_history": "00854-SiKqEZx7Ejt",
+    "position": [
+      0.8122881650924683,
+      -1.257657766342163,
+      7.952626705169678
+    ],
+    "rotation": [
+      0.15576228788165555,
+      0,
+      -0.9877945685586008,
+      0
+    ],
+    "sample_index": 8
+  },
+  {
+    "question": "What is above the bed that's not in the nook?",
+    "category": "object recognition",
+    "question_id": "3f67c4a2-e34e-4c30-aa9f-4e7229978990",
+    "episode_history": "00889-HMkoS756sz6",
+    "position": [
+      7.833050727844238,
+      0.3382798135280609,
+      -7.931643009185791
+    ],
+    "rotation": [
+      0.2821666968570398,
+      0,
+      0.9593653919048714,
+      0
+    ],
+    "sample_index": 9
+  },
+  {
+    "question": "What is above the sink?",
+    "category": "object recognition",
+    "question_id": "96d7f5ef-14b2-432a-8b85-21a0621e41a4",
+    "episode_history": "00855-c5eTyR3Rxyh",
+    "position": [
+      13.079073905944824,
+      -0.2525418698787689,
+      -3.3340065479278564
+    ],
+    "rotation": [
+      0.03422279412898687,
+      0,
+      -0.9994142286169458,
+      0
+    ],
+    "sample_index": 10
+  },
+  {
+    "question": "Where is the broom?",
+    "category": "object localization",
+    "question_id": "30d3104b-cc05-4860-83e8-255fe8311662",
+    "episode_history": "00802-wcojb4TFT35",
+    "position": [
+      -2.7434611320495605,
+      0.1417725831270218,
+      -10.94594955444336
+    ],
+    "rotation": [
+      0.7513213088061533,
+      0,
+      -0.659936580993817,
+      0
+    ],
+    "sample_index": 11
+  },
+  {
+    "question": "What kind of material is the wall on the right side of the staircase?",
+    "category": "world knowledge",
+    "question_id": "5cc891f2-c7fd-478a-bbc0-03a4b7c66472",
+    "episode_history": "00854-SiKqEZx7Ejt",
+    "position": [
+      0.8122881650924683,
+      -1.257657766342163,
+      7.952626705169678
+    ],
+    "rotation": [
+      0.15576228788165555,
+      0,
+      -0.9877945685586008,
+      0
+    ],
+    "sample_index": 12
+  },
+  {
+    "question": "What is underneath the television?",
+    "category": "spatial understanding",
+    "question_id": "f682883e-b749-4c06-8859-c001c533d3b4",
+    "episode_history": "00862-LT9Jq6dN3Ea",
+    "position": [
+      1.0060755014419556,
+      0.10602807998657227,
+      -4.515120506286621
+    ],
+    "rotation": [
+      0.13936280912277751,
+      0,
+      -0.9902413884671799,
+      0
+    ],
+    "sample_index": 13
+  },
+  {
+    "question": "Where is the pillow with a hexagonal pattern?",
+    "category": "object localization",
+    "question_id": "46a04f3a-56a5-4547-9cd9-c683919c0eb1",
+    "episode_history": "00845-c3WKCnkEdha",
+    "position": [
+      1.3552937507629395,
+      0.10569097101688385,
+      -5.134097576141357
+    ],
+    "rotation": [
+      0.45434931833241055,
+      0,
+      -0.89082360595736,
+      0
+    ],
+    "sample_index": 14
+  },
+  {
+    "question": "Where is the painting of a feather?",
+    "category": "object localization",
+    "question_id": "ffad74a4-20fa-4980-850f-83a1d996ba0b",
+    "episode_history": "00821-eF36g7L6Z9M",
+    "position": [
+      2.1569578647613525,
+      -3.4702470302581787,
+      3.761298656463623
+    ],
+    "rotation": [
+      0.6584145426611049,
+      0,
+      -0.7526554922488562,
+      0
+    ],
+    "sample_index": 15
+  },
+  {
+    "question": "What type of car is in the garage?",
+    "category": "world knowledge",
+    "question_id": "7f15d867-8ba6-47fa-9bca-9d9ae64046b7",
+    "episode_history": "00802-wcojb4TFT35",
+    "position": [
+      -2.7434611320495605,
+      0.1417725831270218,
+      -10.94594955444336
+    ],
+    "rotation": [
+      0.7513213088061533,
+      0,
+      -0.659936580993817,
+      0
+    ],
+    "sample_index": 16
+  },
+  {
+    "question": "Where is the picture with the red flowers?",
+    "category": "object localization",
+    "question_id": "4868b6d7-d999-4264-9c19-8fd7a4db93cd",
+    "episode_history": "00833-dHwjuKfkRUR",
+    "position": [
+      5.582279682159424,
+      -1.025712490081787,
+      3.1083579063415527
+    ],
+    "rotation": [
+      0.7617360728931313,
+      0,
+      0.6478874556999465,
+      0
+    ],
+    "sample_index": 17
+  },
+  {
+    "question": "I like to drink my coffee outside, what can I do?",
+    "category": "world knowledge",
+    "question_id": "28c1a366-3c5e-43d2-9ec9-e57000a08148",
+    "episode_history": "00814-p53SfW6mjZe",
+    "position": [
+      -12.138938903808594,
+      2.804812431335449,
+      -12.06988525390625
+    ],
+    "rotation": [
+      0.7780477020121771,
+      0,
+      0.6282052000688712,
+      0
+    ],
+    "sample_index": 18
+  },
+  {
+    "question": "Is the fireplace lit?",
+    "category": "object state recognition",
+    "question_id": "adabb0fc-a2ff-4f42-8c51-8af85c2ac2fc",
+    "episode_history": "00862-LT9Jq6dN3Ea",
+    "position": [
+      1.0060755014419556,
+      0.10602807998657227,
+      -4.515120506286621
+    ],
+    "rotation": [
+      0.13936280912277751,
+      0,
+      -0.9902413884671799,
+      0
+    ],
+    "sample_index": 19
+  },
+  {
+    "question": "How many staircases are there?",
+    "category": "world knowledge",
+    "question_id": "068f988b-7c7e-4c3e-b194-fcc99c2d6d9c",
+    "episode_history": "00897-LEFTm3JecaC",
+    "position": [
+      -11.407182693481445,
+      0.13376569747924805,
+      0.770541787147522
+    ],
+    "rotation": [
+      0.854466140129461,
+      0,
+      0.5195070888566009,
+      0
+    ],
+    "sample_index": 20
+  },
+  {
+    "question": "what color is the door of the bedroom?",
+    "category": "attribute recognition",
+    "question_id": "182db45a-eeda-4ccd-841b-20ce864f5c1e",
+    "episode_history": "00868-vd3HHTEpmyA",
+    "position": [
+      -6.323617458343506,
+      0.038851022720336914,
+      -1.1387182474136353
+    ],
+    "rotation": [
+      0.5165656891494109,
+      0,
+      0.8562475627957105,
+      0
+    ],
+    "sample_index": 21
+  },
+  {
+    "question": "Is the front door open?",
+    "category": "object state recognition",
+    "question_id": "ecad68d2-a16f-4a3e-b8a1-a70ec1c5cf00",
+    "episode_history": "00826-BFRyYbPCCPE",
+    "position": [
+      -3.206104040145874,
+      0.17934048175811768,
+      2.930025577545166
+    ],
+    "rotation": [
+      1.0,
+      0.0,
+      2.4585802748333663e-05,
+      0.0
+    ],
+    "sample_index": 22
+  },
+  {
+    "question": "What is hung along the walls of the staircase?",
+    "category": "spatial understanding",
+    "question_id": "2105be27-3075-4024-aa9d-bbe2c8d171e5",
+    "episode_history": "00830-5jp3fCRSRjc",
+    "position": [
+      -1.9578090906143188,
+      0.13294926285743713,
+      -2.576164484024048
+    ],
+    "rotation": [
+      0.5134491219496706,
+      0,
+      0.858120037738959,
+      0
+    ],
+    "sample_index": 23
+  },
+  {
+    "question": "How can I reach the wine glasses if I'm too short?",
+    "category": "functional reasoning",
+    "question_id": "c64f520c-6450-413c-99da-979be386ff86",
+    "episode_history": "00861-GLAQ4DNUx5U",
+    "position": [
+      -5.437258720397949,
+      -1.5928866863250732,
+      -0.415338933467865
+    ],
+    "rotation": [
+      0.6065453324367147,
+      0,
+      -0.7950489039670674,
+      0
+    ],
+    "sample_index": 24
+  },
+  {
+    "question": "What is the circular object on the wall next to the staircase?",
+    "category": "object recognition",
+    "question_id": "987aac58-d2a4-417e-84fc-4b1ede9934a9",
+    "episode_history": "00830-5jp3fCRSRjc",
+    "position": [
+      -1.9578090906143188,
+      0.13294926285743713,
+      -2.576164484024048
+    ],
+    "rotation": [
+      0.5134491219496706,
+      0,
+      0.858120037738959,
+      0
+    ],
+    "sample_index": 25
+  },
+  {
+    "question": "What is above the table on the wall you see when exiting the bedroom?",
+    "category": "object recognition",
+    "question_id": "5b8104b6-6919-4e4a-803a-71850d8bb1d7",
+    "episode_history": "00862-LT9Jq6dN3Ea",
+    "position": [
+      1.0060755014419556,
+      0.10602807998657227,
+      -4.515120506286621
+    ],
+    "rotation": [
+      0.13936280912277751,
+      0,
+      -0.9902413884671799,
+      0
+    ],
+    "sample_index": 26
+  },
+  {
+    "question": "What is on top of the washing machine?",
+    "category": "spatial understanding",
+    "question_id": "b70465b8-53a3-436f-b12f-2d8cdf8f1856",
+    "episode_history": "00861-GLAQ4DNUx5U",
+    "position": [
+      -5.437258720397949,
+      -1.5928866863250732,
+      -0.415338933467865
+    ],
+    "rotation": [
+      0.6065453324367147,
+      0,
+      -0.7950489039670674,
+      0
+    ],
+    "sample_index": 27
+  },
+  {
+    "question": "What kind of staircase is in this building?",
+    "category": "world knowledge",
+    "question_id": "490a726f-7323-46cd-96ca-9405d881d08a",
+    "episode_history": "00854-SiKqEZx7Ejt",
+    "position": [
+      0.8122881650924683,
+      -1.257657766342163,
+      7.952626705169678
+    ],
+    "rotation": [
+      0.15576228788165555,
+      0,
+      -0.9877945685586008,
+      0
+    ],
+    "sample_index": 28
+  },
+  {
+    "question": "is there an area between the beds to place a glass of water",
+    "category": "spatial understanding",
+    "question_id": "af709fd8-dca2-4697-9548-07aa9d157d8e",
+    "episode_history": "00805-SUHsP6z2gcJ",
+    "position": [
+      9.212834358215332,
+      0.1239565908908844,
+      -12.107841491699219
+    ],
+    "rotation": [
+      0.5207142816999315,
+      0,
+      -0.853731009647491,
+      0
+    ],
+    "sample_index": 29
+  },
+  {
+    "question": "What is the color of the walls in the bedroom?",
+    "category": "attribute recognition",
+    "question_id": "c5a16c11-e855-4abe-bfe5-33df48982386",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      2.8813371658325195,
+      0.018402770161628723,
+      -5.657071590423584
+    ],
+    "rotation": [
+      0.9930730759756501,
+      0,
+      -0.11749836497696813,
+      0
+    ],
+    "sample_index": 30
+  },
+  {
+    "question": "where can I store books",
+    "category": "functional reasoning",
+    "question_id": "2eb55dd7-a1bf-490f-a7e7-5e9786e55a6f",
+    "episode_history": "00817-X4qjx5vquwH",
+    "position": [
+      -2.5485947132110596,
+      3.272508382797241,
+      -9.45602798461914
+    ],
+    "rotation": [
+      0.7981607906622114,
+      0,
+      0.6024444806365759,
+      0
+    ],
+    "sample_index": 31
+  },
+  {
+    "question": "What is next to the posters on the wall in the staircase?",
+    "category": "object recognition",
+    "question_id": "b0740f05-dbf1-4835-b16e-62d01d371a78",
+    "episode_history": "00842-hkr2MGpHD6B",
+    "position": [
+      -1.4824944734573364,
+      -2.3820176124572754,
+      7.45214319229126
+    ],
+    "rotation": [
+      0.6283546509701726,
+      0,
+      0.7779270098178572,
+      0
+    ],
+    "sample_index": 32
+  },
+  {
+    "question": "where can I keep a couple of apples?",
+    "category": "functional reasoning",
+    "question_id": "67cd7145-4b1f-4b2a-a698-8e4738cb7c41",
+    "episode_history": "00880-Nfvxx8J5NCo",
+    "position": [
+      -5.038767337799072,
+      0.18085697293281555,
+      -2.926043748855591
+    ],
+    "rotation": [
+      0.9471137387673999,
+      0,
+      -0.32089806144325245,
+      0
+    ],
+    "sample_index": 33
+  },
+  {
+    "question": "What is above the red couch?",
+    "category": "object recognition",
+    "question_id": "9a0fe947-4c0b-47b8-a1dc-414f2d555c67",
+    "episode_history": "00875-66seV3BWPoX",
+    "position": [
+      -6.495024681091309,
+      -3.136113405227661,
+      -2.682345151901245
+    ],
+    "rotation": [
+      0.866480713057088,
+      0,
+      -0.4992105506698355,
+      0
+    ],
+    "sample_index": 34
+  },
+  {
+    "question": "There is an object to tell the time in this scene, in which room is it?",
+    "category": "functional reasoning",
+    "question_id": "30cb94c6-57ed-4012-baaf-7f304117ad6a",
+    "episode_history": "00846-LNg5mXe1BDj",
+    "position": [
+      -0.8795634508132935,
+      -2.3900160789489746,
+      0.2594883441925049
+    ],
+    "rotation": [
+      0.9930739500567628,
+      0,
+      -0.11749097717977415,
+      0
+    ],
+    "sample_index": 35
+  },
+  {
+    "question": "What is on the opposite wall of the bed?",
+    "category": "spatial understanding",
+    "question_id": "8b193fd8-ac3f-40bf-add7-3b7dabacc87c",
+    "episode_history": "00844-q5QZSEeHe5g",
+    "position": [
+      8.220131874084473,
+      -1.7255359888076782,
+      3.8582687377929688
+    ],
+    "rotation": [
+      0.06783240975808816,
+      0,
+      -0.997696729565859,
+      0
+    ],
+    "sample_index": 36
+  },
+  {
+    "question": "How can I turn off the lamp in the bedroom?",
+    "category": "functional reasoning",
+    "question_id": "37f74dbf-05d9-44c0-a5d0-6d996d16ccc5",
+    "episode_history": "00878-XB4GS9ShBRE",
+    "position": [
+      -1.518722414970398,
+      0.06723692268133163,
+      -0.8464570641517639
+    ],
+    "rotation": [
+      0.11309736445579675,
+      0,
+      0.9935839099709459,
+      0
+    ],
+    "sample_index": 37
+  },
+  {
+    "question": "what color is the bed runner",
+    "category": "attribute recognition",
+    "question_id": "57c11c60-479e-4bb6-9c10-c90c58debc10",
+    "episode_history": "00805-SUHsP6z2gcJ",
+    "position": [
+      9.212834358215332,
+      0.1239565908908844,
+      -12.107841491699219
+    ],
+    "rotation": [
+      0.5207142816999315,
+      0,
+      -0.853731009647491,
+      0
+    ],
+    "sample_index": 38
+  },
+  {
+    "question": "What is on the ceiling in front of the upstairs bedroom?",
+    "category": "spatial understanding",
+    "question_id": "0748efce-1cd1-4b0f-89c3-1248e49bc8fc",
+    "episode_history": "00873-bxsVRursffK",
+    "position": [
+      -4.080710411071777,
+      -1.1753239631652832,
+      -6.225074768066406
+    ],
+    "rotation": [
+      0.9646748484478872,
+      0,
+      0.2634434223358897,
+      0
+    ],
+    "sample_index": 39
+  },
+  {
+    "question": "what can be seen in the mirror on top of staircase?",
+    "category": "object recognition",
+    "question_id": "ca7b3e07-1300-4c31-befe-d3e39c70e77a",
+    "episode_history": "00818-rJhMRvNn4DS",
+    "position": [
+      -3.8740763664245605,
+      2.878265619277954,
+      -4.16086483001709
+    ],
+    "rotation": [
+      0.2185420061021844,
+      0,
+      0.9758275419195919,
+      0
+    ],
+    "sample_index": 40
+  },
+  {
+    "question": "on which floor is the washing machine",
+    "category": "object localization",
+    "question_id": "59df90ad-e54a-48a3-8ac6-7c00e48f0b3d",
+    "episode_history": "00817-X4qjx5vquwH",
+    "position": [
+      -2.5485947132110596,
+      3.272508382797241,
+      -9.45602798461914
+    ],
+    "rotation": [
+      0.7981607906622114,
+      0,
+      0.6024444806365759,
+      0
+    ],
+    "sample_index": 41
+  },
+  {
+    "question": "What is in between the two bedroom doorways?",
+    "category": "spatial understanding",
+    "question_id": "92fc2743-e2d7-4504-bb94-4b95c4f9596d",
+    "episode_history": "00833-dHwjuKfkRUR",
+    "position": [
+      5.582279682159424,
+      -1.025712490081787,
+      3.1083579063415527
+    ],
+    "rotation": [
+      0.7617360728931313,
+      0,
+      0.6478874556999465,
+      0
+    ],
+    "sample_index": 42
+  },
+  {
+    "question": "Are the ceiling lights in the living room turned on?",
+    "category": "object state recognition",
+    "question_id": "d6142b7c-27e3-4aef-bca7-2cfddca328f4",
+    "episode_history": "00816-q3hn1WQ12rz",
+    "position": [
+      -7.498728275299072,
+      0.0462651252746582,
+      -1.4512289762496948
+    ],
+    "rotation": [
+      0.48448317350555675,
+      0,
+      0.8748005798980615,
+      0
+    ],
+    "sample_index": 43
+  },
+  {
+    "question": "What is in the center of the room with the stairs?",
+    "category": "spatial understanding",
+    "question_id": "884e2405-85f6-446f-a0ab-a03e537e5184",
+    "episode_history": "00875-66seV3BWPoX",
+    "position": [
+      -6.495024681091309,
+      -3.136113405227661,
+      -2.682345151901245
+    ],
+    "rotation": [
+      0.866480713057088,
+      0,
+      -0.4992105506698355,
+      0
+    ],
+    "sample_index": 44
+  },
+  {
+    "question": "Is the coffee pot full or empty?",
+    "category": "object state recognition",
+    "question_id": "08c5d44c-4500-4c11-a2ca-d2cf924c0b46",
+    "episode_history": "00871-VBzV5z6i1WS",
+    "position": [
+      7.242537498474121,
+      0.15634113550186157,
+      -4.651410102844238
+    ],
+    "rotation": [
+      0.7626913894228919,
+      0,
+      0.6467625874307964,
+      0
+    ],
+    "sample_index": 45
+  },
+  {
+    "question": "is the outside door open or closed?",
+    "category": "object state recognition",
+    "question_id": "a14d66fc-180b-49df-a84a-d0fc12ab8ff7",
+    "episode_history": "00827-BAbdmeyTvMZ",
+    "position": [
+      6.835595607757568,
+      0.19520819187164307,
+      -0.014885921031236649
+    ],
+    "rotation": [
+      0.996284057863732,
+      0,
+      0.08612825347454792,
+      0
+    ],
+    "sample_index": 46
+  },
+  {
+    "question": "Are the doors downstairs closed?",
+    "category": "object state recognition",
+    "question_id": "29e05972-8b27-4a2d-b868-3cc072511ff6",
+    "episode_history": "00873-bxsVRursffK",
+    "position": [
+      -4.080710411071777,
+      -1.1753239631652832,
+      -6.225074768066406
+    ],
+    "rotation": [
+      0.9646748484478872,
+      0,
+      0.2634434223358897,
+      0
+    ],
+    "sample_index": 47
+  },
+  {
+    "question": "Are both doors in the bedroom open?",
+    "category": "object state recognition",
+    "question_id": "c36331e1-d0b6-4f58-9f44-5590887b6677",
+    "episode_history": "00853-5cdEh9F2hJL",
+    "position": [
+      2.8813371658325195,
+      0.018402770161628723,
+      -5.657071590423584
+    ],
+    "rotation": [
+      0.9930730759756501,
+      0,
+      -0.11749836497696813,
+      0
+    ],
+    "sample_index": 48
+  },
+  {
+    "question": "Which color is the clock on the wall of the kitchen?",
+    "category": "attribute recognition",
+    "question_id": "f201ab5b-d86b-4472-9fb1-570c4de7f8d7",
+    "episode_history": "00846-LNg5mXe1BDj",
+    "position": [
+      -0.8795634508132935,
+      -2.3900160789489746,
+      0.2594883441925049
+    ],
+    "rotation": [
+      0.9930739500567628,
+      0,
+      -0.11749097717977415,
+      0
+    ],
+    "sample_index": 49
+  },
+  {
+    "question": "what is the object to the right of the TV",
+    "category": "object recognition",
+    "question_id": "225c132a-1ec6-47b3-8f5e-887b91168b93",
+    "episode_history": "00838-kJJyRFXVpx2",
+    "position": [
+      0.0597885400056839,
+      3.5049240589141846,
+      0.7007022500038147
+    ],
+    "rotation": [
+      0.8946303024400339,
+      0,
+      0.4468071417916833,
+      0
+    ],
+    "sample_index": 50
+  },
+  {
+    "question": "Is the bedroom door open?",
+    "category": "object state recognition",
+    "question_id": "4d127d5e-1a90-468c-93a0-0473c2d1623f",
+    "episode_history": "00830-5jp3fCRSRjc",
+    "position": [
+      -1.9578090906143188,
+      0.13294926285743713,
+      -2.576164484024048
+    ],
+    "rotation": [
+      0.5134491219496706,
+      0,
+      0.858120037738959,
+      0
+    ],
+    "sample_index": 51
+  },
+  {
+    "question": "How can I cool down the bedroom",
+    "category": "functional reasoning",
+    "question_id": "f2a5ac3b-be8e-4ed3-be0d-cceb9bc8c797",
+    "episode_history": "00838-kJJyRFXVpx2",
+    "position": [
+      0.0597885400056839,
+      3.5049240589141846,
+      0.7007022500038147
+    ],
+    "rotation": [
+      0.8946303024400339,
+      0,
+      0.4468071417916833,
+      0
+    ],
+    "sample_index": 52
+  },
+  {
+    "question": "what floor is the laundry room on",
+    "category": "spatial understanding",
+    "question_id": "20d8e2de-15af-48f0-89d7-39669e075d81",
+    "episode_history": "00817-X4qjx5vquwH",
+    "position": [
+      -2.5485947132110596,
+      3.272508382797241,
+      -9.45602798461914
+    ],
+    "rotation": [
+      0.7981607906622114,
+      0,
+      0.6024444806365759,
+      0
+    ],
+    "sample_index": 53
+  },
+  {
+    "question": "If the lights suddenly go out, where should I go to fix it?",
+    "category": "functional reasoning",
+    "question_id": "e5c3d2bd-ef67-46a5-badc-f6c9f1421be2",
+    "episode_history": "00808-y9hTuugGdiq",
+    "position": [
+      -1.8968775272369385,
+      0.06139111518859863,
+      0.8202422857284546
+    ],
+    "rotation": [
+      0.9825031488201428,
+      0,
+      -0.18624597326789236,
+      0
+    ],
+    "sample_index": 54
+  },
+  {
+    "question": "where is the paper roll?",
+    "category": "object localization",
+    "question_id": "b93ea8d4-4b9a-46a3-b9b4-3d79c5ce074e",
+    "episode_history": "00880-Nfvxx8J5NCo",
+    "position": [
+      -5.038767337799072,
+      0.18085697293281555,
+      -2.926043748855591
+    ],
+    "rotation": [
+      0.9471137387673999,
+      0,
+      -0.32089806144325245,
+      0
+    ],
+    "sample_index": 55
+  },
+  {
+    "question": "How many stories does this house have?",
+    "category": "world knowledge",
+    "question_id": "22c31dab-ea65-4752-b541-edcdb3c67108",
+    "episode_history": "00816-q3hn1WQ12rz",
+    "position": [
+      -7.498728275299072,
+      0.0462651252746582,
+      -1.4512289762496948
+    ],
+    "rotation": [
+      0.48448317350555675,
+      0,
+      0.8748005798980615,
+      0
+    ],
+    "sample_index": 56
+  },
+  {
+    "question": "What is above the piano?",
+    "category": "spatial understanding",
+    "question_id": "e2a55cb0-a883-4dd6-9b2f-239d92ebd8bc",
+    "episode_history": "00822-nrA1tAA17Yp",
+    "position": [
+      0.2877127528190613,
+      0.08101630210876465,
+      1.2464979887008667
+    ],
+    "rotation": [
+      0.6959356921318453,
+      0,
+      -0.7181041097340757,
+      0
+    ],
+    "sample_index": 57
+  },
+  {
+    "question": "What is the black and red object in the upstairs bedroom?",
+    "category": "object recognition",
+    "question_id": "f9ded8fa-a66c-4a5d-a4fc-5128a25e0257",
+    "episode_history": "00844-q5QZSEeHe5g",
+    "position": [
+      8.220131874084473,
+      -1.7255359888076782,
+      3.8582687377929688
+    ],
+    "rotation": [
+      0.06783240975808816,
+      0,
+      -0.997696729565859,
+      0
+    ],
+    "sample_index": 58
+  },
+  {
+    "question": "Where can I dry my shoes when I come into the house?",
+    "category": "functional reasoning",
+    "question_id": "3c5d9367-f664-4635-80a1-a58f915f483d",
+    "episode_history": "00830-5jp3fCRSRjc",
+    "position": [
+      -1.9578090906143188,
+      0.13294926285743713,
+      -2.576164484024048
+    ],
+    "rotation": [
+      0.5134491219496706,
+      0,
+      0.858120037738959,
+      0
+    ],
+    "sample_index": 59
+  },
+  {
+    "question": "In which room is the frame about the minesota twins?",
+    "category": "object localization",
+    "question_id": "901ac79d-9969-49ab-b7a4-9acba732ea13",
+    "episode_history": "00846-LNg5mXe1BDj",
+    "position": [
+      -0.8795634508132935,
+      -2.3900160789489746,
+      0.2594883441925049
+    ],
+    "rotation": [
+      0.9930739500567628,
+      0,
+      -0.11749097717977415,
+      0
+    ],
+    "sample_index": 60
+  }
+]
