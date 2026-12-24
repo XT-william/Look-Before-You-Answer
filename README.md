@@ -48,7 +48,7 @@ We sampled **60 OpenEQA questions across 34 HM3D scenes** with seed 42. All five
 
 **The coffee pot was an exception.** Q45 was the only question on which G3 earned full credit and G2 did not. The reverse happened on four questions. Random targets may have exposed the agent to more rooms, but we did not measure spatial coverage directly.
 
-**Memory changed which questions the agent solved.** G4 gained four full scores and lost four relative to G3. The recorded camera height also changed from 1.25 m to 1.00 m, so the comparison cannot isolate the effect of memory.
+**G3 and G4 each earned full credit on 14 of 60 questions.** Both earned full credit on the same 10 questions, and each earned full credit on four others.
 
 | Q53 · Reusing a clue | Q44 · Misreading the scene |
 |:---|:---|
@@ -77,7 +77,7 @@ Live experiments require licensed scene assets, a CUDA-capable GPU and access to
 <details>
 <summary><strong>1. Prepare the environment, assets and planner</strong></summary>
 
-Use Linux, Conda, NVIDIA drivers, CUDA, OpenGL/EGL and Graphviz. The study used Python 3.12.14, PyTorch 2.5.1+cu121, Habitat-GS 0.3.3 and an RTX 3080. Start from the project root. Check out the pinned external navigation runtime and apply the [study changes](./integration/episode.patch) for the movement budget, camera and body settings, controller and planner interface. The build helper targets CUDA architecture 86. Adjust `CMAKE_CUDA_ARCHITECTURES` for other GPUs.
+Use Linux, Conda, NVIDIA drivers, CUDA, OpenGL/EGL and Graphviz. The study used Python 3.12.14, PyTorch 2.5.1+cu121, Habitat-GS 0.3.3 and an RTX 3080. Start from the project root. Check out the pinned external navigation runtime and apply the [study changes](./integration/episode.patch) for the movement budget, controller and planner interface. The build helper targets CUDA architecture 86. Adjust `CMAKE_CUDA_ARCHITECTURES` for other GPUs.
 
 ```bash
 git clone https://github.com/zju3dv/SuperNav.git SuperNav
@@ -96,7 +96,7 @@ cp -n OPENEQA/config-random.example.json OPENEQA/config-random.json
 - Place the [learned executor checkpoint](https://huggingface.co/the0xka1/SuperNav-Learned-Executor) at `checkpoints/learned-executor/ckpt_latest125.pt`.
 - Use `OPENEQA/hm3d-questions-only.json` and the frozen `OPENEQA/questions60.json` split. The latter stores the question order and the starting pose for each scene. Using the simulator's default spawn changes the task.
 - Configure your own `agent_id` and `skills` references. The reported planner was `gpt-6.1-terra` with high reasoning effort. The first skill selects global navigation targets. G2 samples them at random, while G3 and G4 use the question. The second skill selects a local point for the controller. Replace the example version numbers with the versions in your account. Keep credentials out of version control.
-- Set `max_steps` to 20. To reproduce the archived settings, use `sensor_height` of 1.25 for G1–G3 and omit the optional `agent_height` override. G4 uses `sensor_height` of 1.00 and `agent_height` of 1.50. Both templates start with the G1–G3 settings.
+- Set `max_steps` to 20 for the active conditions.
 
 </details>
 
@@ -109,7 +109,7 @@ Start the policy service and Habitat bridge in one terminal. Leave both running.
 env/bin/python OPENEQA/start_local.py
 ```
 
-In another Bash terminal, set your API key locally. With the G3 settings above, run Q45 at its [recorded starting pose](./reproduction/q45-start.json).
+In another Bash terminal, set your API key locally and run Q45 with G3 at its [recorded starting pose](./reproduction/q45-start.json).
 
 ```bash
 read -rsp "OpenAI API key: " OPENAI_API_KEY
@@ -128,7 +128,7 @@ env/bin/python OPENEQA/run60.py 2
 env/bin/python OPENEQA/run60.py 3
 ```
 
-For G4, change `OPENEQA/config.json` to the G4 heights above, restart the services in the first terminal and run the graph condition.
+For G4, follow the [graph memory setup](./graph/README.md), restart the services in the first terminal and run the graph condition.
 
 ```bash
 env/bin/python OPENEQA/run60.py 4

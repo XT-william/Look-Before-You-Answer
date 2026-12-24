@@ -1,5 +1,7 @@
 # 第四组 · 稀疏语义图问答
 
+复现 G4 时，在 `OPENEQA/config.json` 中设置 `sensor_height` 为 `1.00`、`agent_height` 为 `1.50`、`max_steps` 为 `20`。
+
 在项目根目录启动 OpenEQA 原有的本地服务，一次启动可供两种模式使用。
 
 ```bash
